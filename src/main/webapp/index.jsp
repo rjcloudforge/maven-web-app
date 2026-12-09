@@ -7,7 +7,7 @@
     String motto = "Learn Today. Innovate Tomorrow. Lead the Future.";
     String mottoBanner = "Learn Today &bull; Innovate Tomorrow &bull; Lead the Future";
     String mobileDisplay = "+91 9951737896";
-    String whatsappNumber = "919951737896";
+    String whatsappNumber = "+91 9951737896";
     String email = "rjcloudforge@gmail.com";
     int currentYear = Year.now().getValue();
 %>

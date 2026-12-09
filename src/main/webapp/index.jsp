@@ -1,8 +1,8 @@
 <%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
 <%@ page import="java.time.Year" %>
 <%
-    String brandPrefix = "Welcome RJCloud ";
-    String brandSuffix = "Forge";
+    String brandPrefix = " RJCloud ";
+    String brandSuffix = "Forge Technologies ";
     String fullBrand = brandPrefix + brandSuffix;
     String motto = "Learn Today. Innovate Tomorrow. Lead the Future.";
     String mottoBanner = "Learn Today &bull; Innovate Tomorrow &bull; Lead the Future";

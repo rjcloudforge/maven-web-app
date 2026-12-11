@@ -2,7 +2,7 @@
 <%@ page import="java.time.Year" %>
 <%
     String brandPrefix = " RJCloud ";
-    String brandSuffix = "Forge Technologies ";
+    String brandSuffix = "Forge  ";
     String fullBrand = brandPrefix + brandSuffix;
     String motto = "Learn Today. Innovate Tomorrow. Lead the Future.";
     String mottoBanner = "Learn Today &bull; Innovate Tomorrow &bull; Lead the Future";
